@@ -60,8 +60,8 @@ ReactDOM.render(
   <BrowserRouter>
     <Provider store={store}>
       <React.Fragment>
-        <Route exact path="/" component={AuthorQuiz} />
-        <Route path="/add" component={AddAuthorForm} />
+        <Route exact path="/" render={() => <AuthorQuiz />} />
+        <Route path="/add" render={routeProps => <AddAuthorForm {...routeProps} />} />
       </React.Fragment>
     </Provider>
   </BrowserRouter>, document.getElementById('root'));
