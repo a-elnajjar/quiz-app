@@ -2,13 +2,16 @@
   "name": "quiz-app",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "dependencies": {
     "ajv": "^8.18.0",
+    "ajv-formats": "^3.0.1",
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
     "react-redux": "^7.2.9",
     "react-router-dom": "^4.3.1",
-    "react-scripts": "^5.0.1",
     "redux": "^5.0.1",
     "underscore": "^1.9.1"
   },
@@ -18,16 +21,17 @@
     "@testing-library/react": "^12.1.5",
     "@testing-library/user-event": "^13.5.0",
     "@vitejs/plugin-react": "^6.3.1",
-    "vite": "^8.4.5"
+    "jsdom": "^31.3.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
+    "start": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test:watch": "vitest"
   },
   "browserslist": [
     ">0.2%",

@@ -6,7 +6,6 @@ import { Provider } from 'react-redux';
 import './index.css';
 import AuthorQuiz from './AuthorQuiz';
 import AddAuthorForm from './AddAuthorForm';
-import { register as registerServiceWorker } from './serviceWorker';
 import { shuffle, sample } from 'underscore';
 import authors from './authors.json';
 
@@ -66,5 +65,3 @@ ReactDOM.render(
       </React.Fragment>
     </Provider>
   </BrowserRouter>, document.getElementById('root'));
-
-registerServiceWorker();

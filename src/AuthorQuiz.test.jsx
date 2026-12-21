@@ -1,4 +1,5 @@
 import React from 'react';
+import { describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import '@testing-library/jest-dom';
@@ -15,7 +16,7 @@ const state = {
       imageUrl: 'images/authors/charlesdickens.jpg',
       imageSource: 'Wikimedia Commons',
       books: ['David Copperfield', 'A Tale of Two Cities']
-    },
+    }
   },
   highlight: 'none',
   score: { correct: 0, total: 0 }
@@ -23,7 +24,7 @@ const state = {
 
 function renderQuiz(quizState = state) {
   const store = createStore((currentState = quizState) => currentState);
-  const dispatch = jest.spyOn(store, 'dispatch');
+  const dispatch = vi.spyOn(store, 'dispatch');
 
   render(
     <Provider store={store}>
