@@ -9,7 +9,7 @@ A React/Redux author-book quiz game. Players match author images to their books.
 - **React** 16.14.0 — class and function components, PropTypes
 - **Redux** 5.0.1 + **React-Redux** 7.2.9 — global state via `connect()` HOC
 - **React-Router-DOM** 4.3.1 — `BrowserRouter`, routes at `/` and `/add`
-- **Enzyme** 3.7.0 + Jest — component testing
+- **React Testing Library** + Jest — component testing
 - **Underscore.js** — `_.shuffle`, `_.sample` for game randomization
 - **AJV** 8.18.0 — JSON schema validation
 - **Bootstrap** (CSS only, bundled in `src/bootstrap.min.css`)
@@ -21,7 +21,7 @@ src/
   index.js            # Redux store, reducer, routing, seed authors
   AuthorQuiz.js       # Main quiz component (Redux-connected)
   AddAuthorForm.js    # Add author form with validation (class component)
-  AuthorQuiz.test.js  # Enzyme tests
+  AuthorQuiz.test.js  # React Testing Library tests
   App.css             # Quiz UI styles
   AddAuthorForm.css   # Form styles
 public/
@@ -40,15 +40,14 @@ public/
 
 ```bash
 npm start    # Dev server
-npm test     # Run Enzyme/Jest tests
+npm test     # Run React Testing Library/Jest tests
 npm run build  # Production build
 ```
 
 ## Testing
 
-- Uses Enzyme `mount()` for full rendering
-- Adapter configured for React 16 at the top of `AuthorQuiz.test.js`
-- Test cases cover: rendering, answer selection callbacks, background color states
+- Uses React Testing Library to render components with Redux and router providers
+- Test cases cover: rendering, answer selection actions, background color states
 
 ## Notes
 

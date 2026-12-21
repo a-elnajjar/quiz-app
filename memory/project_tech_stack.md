@@ -9,7 +9,7 @@ type: project
 - **React** 16.14.0 — class + function components, PropTypes
 - **Redux** 5.0.1 + **React-Redux** 7.2.9 — `connect()` HOC pattern
 - **React-Router-DOM** 4.3.1 — routes: `/` (quiz), `/add` (add author)
-- **Enzyme** 3.7.0 + **Jest** — testing via `mount()`, React 16 adapter
+- **React Testing Library** + **Jest** — component testing with Redux and router providers
 - **Underscore.js** 1.9.1 — `_.shuffle`, `_.sample` for game randomization
 - **AJV** 8.18.0 — JSON schema validation
 - **Bootstrap** — CSS only, bundled as `src/bootstrap.min.css`
